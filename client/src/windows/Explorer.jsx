@@ -5,8 +5,7 @@ import { useContent } from "../store/content.js";
 import { useWindowStore } from "../store/window.js";
 
 const FOLDERS = {
-  projects: { label: "Projects", icon: "explorer", filter: (p) => p.status !== "future" },
-  future: { label: "Future projects", icon: "folderFuture", filter: (p) => p.status === "future" },
+  projects: { label: "Projects", icon: "explorer", filter: () => true },
 };
 
 export default function Explorer() {
