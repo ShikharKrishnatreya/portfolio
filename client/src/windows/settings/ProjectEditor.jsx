@@ -75,7 +75,7 @@ export default function ProjectEditor({ initial, onDone }) {
             {Object.entries(STATUS).map(([k, v]) => (
               <option key={k} value={k}>
                 {v}
-                {k === "future" ? " (shows in Future projects)" : ""}
+                
               </option>
             ))}
           </select>
